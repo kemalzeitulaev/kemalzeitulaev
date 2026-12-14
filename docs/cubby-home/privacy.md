@@ -9,7 +9,7 @@ Cubby: Home stores your catalog on your device. Your catalog can contain item an
 
 The camera takes item photos and scans labels. The system photo picker lets you select individual photos. Speech recognition and image analysis run on your device. Reminders use local notifications. Item names, places and tags can appear in system search, and pinned items can appear in the widget. You control access to camera, microphone, speech recognition and notifications in your device settings.
 
-Sign in with Apple provides an account identifier and a name if you share it. The app stores the sign-in details in Keychain and uses the identifier to associate your private iCloud catalogs with your account. If you use iCloud sync, Apple stores catalog copies in your private iCloud database. Family catalogs are accessible to the people you invite. Apple also processes Pro purchases through the App Store. [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
+Sign in with Apple provides an account identifier and a name if you share it. The app stores the sign-in details in Keychain and uses the identifier to associate your private iCloud catalogs with your account. If you use iCloud sync, Apple stores catalog copies in your private iCloud database. Family catalogs are accessible to the people you invite. [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
 
 You choose where to save exported backups and whom to share them with. Backups and shared files contain catalog data. System backups may also contain app data according to your device settings.
 
@@ -21,7 +21,7 @@ Cubby: Home хранит каталог на вашем устройстве. В
 
 Камера снимает вещи и сканирует наклейки. Системная галерея позволяет выбрать отдельные фотографии. Распознавание речи и анализ изображений работают на устройстве. Напоминания используют локальные уведомления. Названия вещей, места и теги могут появляться в системном поиске, закреплённые вещи — в виджете. Разрешениями можно управлять в настройках устройства.
 
-Если вы входите через Apple, приложение сохраняет предоставленный идентификатор аккаунта и имя в Связке ключей. Идентификатор нужен для привязки личных копий iCloud к аккаунту. При синхронизации Apple хранит копии каталога в вашем частном разделе iCloud. Общий каталог доступен приглашённым участникам. Покупку Pro обрабатывает Apple через App Store. [Политика конфиденциальности Apple](https://www.apple.com/legal/privacy/)
+Если вы входите через Apple, приложение сохраняет предоставленный идентификатор аккаунта и имя в Связке ключей. Идентификатор нужен для привязки личных копий iCloud к аккаунту. При синхронизации Apple хранит копии каталога в вашем частном разделе iCloud. Общий каталог доступен приглашённым участникам. [Политика конфиденциальности Apple](https://www.apple.com/legal/privacy/)
 
 Вы выбираете, где хранить экспортированные копии и кому их передать. Они содержат данные каталога. Системная резервная копия устройства также может включать данные приложения в зависимости от ваших настроек.
 
@@ -33,7 +33,7 @@ Cubby: Home guarda el catálogo en tu dispositivo. El catálogo puede contener n
 
 La cámara sirve para fotografiar objetos y escanear etiquetas. Puedes seleccionar fotos con el selector de iOS. El reconocimiento de voz y el análisis de imágenes se realizan en el dispositivo. Los recordatorios usan notificaciones locales. Los nombres, lugares y etiquetas pueden aparecer en la búsqueda del sistema, y los objetos fijados, en el widget. Puedes gestionar los permisos en Ajustes.
 
-Cuando inicias sesión con Apple, el identificador de tu cuenta y el nombre que compartas se guardan en el llavero. La sincronización guarda copias en tu base de datos privada de iCloud. Los catálogos familiares están disponibles para las personas invitadas. Apple gestiona la compra de Pro en App Store. [Política de privacidad de Apple](https://www.apple.com/legal/privacy/)
+Cuando inicias sesión con Apple, el identificador de tu cuenta y el nombre que compartas se guardan en el llavero. La sincronización guarda copias en tu base de datos privada de iCloud. Los catálogos familiares están disponibles para las personas invitadas. [Política de privacidad de Apple](https://www.apple.com/legal/privacy/)
 
 Tú eliges dónde guardar los archivos exportados y con quién compartirlos. Las copias del dispositivo también pueden contener datos de la app según tus ajustes.
 
@@ -45,7 +45,7 @@ Cubby: Home speichert deinen Katalog auf deinem Gerät. Der Katalog kann Namen v
 
 Mit der Kamera kannst du Dinge fotografieren und Etiketten scannen. In der Systemauswahl kannst du einzelne Fotos auswählen. Spracherkennung und Bildanalyse finden auf dem Gerät statt. Für Erinnerungen werden lokale Mitteilungen verwendet. Namen, Orte und Tags können in der Systemsuche erscheinen, angeheftete Dinge im Widget. Du kannst die Berechtigungen in den Geräteeinstellungen verwalten.
 
-Bei „Mit Apple anmelden“ werden die Kontokennung und ein freigegebener Name im Schlüsselbund gespeichert. Bei der Synchronisierung legt Apple eine Kopie in deiner privaten iCloud-Datenbank ab. Auf einen Familienkatalog haben eingeladene Personen Zugriff. Apple verarbeitet den Pro-Kauf über den App Store. [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/)
+Bei „Mit Apple anmelden“ werden die Kontokennung und ein freigegebener Name im Schlüsselbund gespeichert. Bei der Synchronisierung legt Apple eine Kopie in deiner privaten iCloud-Datenbank ab. Auf einen Familienkatalog haben eingeladene Personen Zugriff. [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/)
 
 Du wählst aus, wo du exportierte Kopien speicherst und mit wem du sie teilst. Je nach Geräteeinstellungen können auch Gerätesicherungen App-Daten enthalten.
 
